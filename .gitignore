@@ -1,0 +1,8 @@
+/build/
+/obj/
+/dist/
+*.dll
+*.exe
+*.pdb
+*.zip
+__pycache__/

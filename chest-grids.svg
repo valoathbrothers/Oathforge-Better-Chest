@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" role="img" aria-labelledby="title desc">
+  <title id="title">Chest capacity in Oathforge Better Chest</title>
+  <desc id="desc">Each square is one slot. Gold squares keep their positions. Teal squares show added space. Personal goes from 6 to 18 slots. Wooden goes from 10 to 27 slots. Reinforced goes from 24 to 36 slots. Black metal goes from 32 to 45 slots. Grausten goes from 40 to 54 slots.</desc>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1">
+      <stop stop-color="#113841"/>
+      <stop offset="1" stop-color="#071721"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="280" rx="18" fill="url(#bg)"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(37 0)">
+      <g transform="translate(0 102)" stroke-linejoin="round" stroke-width="1">
+        <path fill="#ffc465" stroke="#ffc465" d="M0 0h14v14h-14ZM18 0h14v14h-14ZM36 0h14v14h-14ZM0 18h14v14h-14ZM18 18h14v14h-14ZM36 18h14v14h-14Z"/>
+        <path fill="#36d5c8" stroke="#36d5c8" d="M54 0h14v14h-14ZM72 0h14v14h-14ZM90 0h14v14h-14ZM108 0h14v14h-14ZM126 0h14v14h-14ZM144 0h14v14h-14ZM54 18h14v14h-14ZM72 18h14v14h-14ZM90 18h14v14h-14ZM108 18h14v14h-14ZM126 18h14v14h-14ZM144 18h14v14h-14Z"/>
+      </g>
+      <text x="79" y="170" fill="#e5f1f1" font-size="21" font-weight="600">Personal</text>
+      <text x="79" y="205" font-size="26" font-weight="700" fill="#ffffff">6 → 18</text>
+    </g>
+    <g transform="translate(229 0)">
+      <g transform="translate(0 84)" stroke-linejoin="round" stroke-width="1">
+        <path fill="#ffc465" stroke="#ffc465" d="M0 0h14v14h-14ZM18 0h14v14h-14ZM36 0h14v14h-14ZM54 0h14v14h-14ZM72 0h14v14h-14ZM0 18h14v14h-14ZM18 18h14v14h-14ZM36 18h14v14h-14ZM54 18h14v14h-14ZM72 18h14v14h-14Z"/>
+        <path fill="#36d5c8" stroke="#36d5c8" d="M90 0h14v14h-14ZM108 0h14v14h-14ZM126 0h14v14h-14ZM144 0h14v14h-14ZM90 18h14v14h-14ZM108 18h14v14h-14ZM126 18h14v14h-14ZM144 18h14v14h-14ZM0 36h14v14h-14ZM18 36h14v14h-14ZM36 36h14v14h-14ZM54 36h14v14h-14ZM72 36h14v14h-14ZM90 36h14v14h-14ZM108 36h14v14h-14ZM126 36h14v14h-14ZM144 36h14v14h-14Z"/>
+      </g>
+      <text x="79" y="170" fill="#e5f1f1" font-size="21" font-weight="600">Wooden</text>
+      <text x="79" y="205" font-size="26" font-weight="700" fill="#ffffff">10 → 27</text>
+    </g>
+    <g transform="translate(421 0)">
+      <g transform="translate(0 66)" stroke-linejoin="round" stroke-width="1">
+        <path fill="#ffc465" stroke="#ffc465" d="M0 0h14v14h-14ZM18 0h14v14h-14ZM36 0h14v14h-14ZM54 0h14v14h-14ZM72 0h14v14h-14ZM90 0h14v14h-14ZM0 18h14v14h-14ZM18 18h14v14h-14ZM36 18h14v14h-14ZM54 18h14v14h-14ZM72 18h14v14h-14ZM90 18h14v14h-14ZM0 36h14v14h-14ZM18 36h14v14h-14ZM36 36h14v14h-14ZM54 36h14v14h-14ZM72 36h14v14h-14ZM90 36h14v14h-14ZM0 54h14v14h-14ZM18 54h14v14h-14ZM36 54h14v14h-14ZM54 54h14v14h-14ZM72 54h14v14h-14ZM90 54h14v14h-14Z"/>
+        <path fill="#36d5c8" stroke="#36d5c8" d="M108 0h14v14h-14ZM126 0h14v14h-14ZM144 0h14v14h-14ZM108 18h14v14h-14ZM126 18h14v14h-14ZM144 18h14v14h-14ZM108 36h14v14h-14ZM126 36h14v14h-14ZM144 36h14v14h-14ZM108 54h14v14h-14ZM126 54h14v14h-14ZM144 54h14v14h-14Z"/>
+      </g>
+      <text x="79" y="170" fill="#e5f1f1" font-size="21" font-weight="600">Reinforced</text>
+      <text x="79" y="205" font-size="26" font-weight="700" fill="#ffffff">24 → 36</text>
+    </g>
+    <g transform="translate(613 0)">
+      <g transform="translate(0 48)" stroke-linejoin="round" stroke-width="1">
+        <path fill="#ffc465" stroke="#ffc465" d="M0 0h14v14h-14ZM18 0h14v14h-14ZM36 0h14v14h-14ZM54 0h14v14h-14ZM72 0h14v14h-14ZM90 0h14v14h-14ZM108 0h14v14h-14ZM126 0h14v14h-14ZM0 18h14v14h-14ZM18 18h14v14h-14ZM36 18h14v14h-14ZM54 18h14v14h-14ZM72 18h14v14h-14ZM90 18h14v14h-14ZM108 18h14v14h-14ZM126 18h14v14h-14ZM0 36h14v14h-14ZM18 36h14v14h-14ZM36 36h14v14h-14ZM54 36h14v14h-14ZM72 36h14v14h-14ZM90 36h14v14h-14ZM108 36h14v14h-14ZM126 36h14v14h-14ZM0 54h14v14h-14ZM18 54h14v14h-14ZM36 54h14v14h-14ZM54 54h14v14h-14ZM72 54h14v14h-14ZM90 54h14v14h-14ZM108 54h14v14h-14ZM126 54h14v14h-14Z"/>
+        <path fill="#36d5c8" stroke="#36d5c8" d="M144 0h14v14h-14ZM144 18h14v14h-14ZM144 36h14v14h-14ZM144 54h14v14h-14ZM0 72h14v14h-14ZM18 72h14v14h-14ZM36 72h14v14h-14ZM54 72h14v14h-14ZM72 72h14v14h-14ZM90 72h14v14h-14ZM108 72h14v14h-14ZM126 72h14v14h-14ZM144 72h14v14h-14Z"/>
+      </g>
+      <text x="79" y="170" fill="#e5f1f1" font-size="21" font-weight="600">Black metal</text>
+      <text x="79" y="205" font-size="26" font-weight="700" fill="#ffffff">32 → 45</text>
+    </g>
+    <g transform="translate(805 0)">
+      <g transform="translate(0 30)" stroke-linejoin="round" stroke-width="1">
+        <path fill="#ffc465" stroke="#ffc465" d="M0 0h14v14h-14ZM18 0h14v14h-14ZM36 0h14v14h-14ZM54 0h14v14h-14ZM72 0h14v14h-14ZM90 0h14v14h-14ZM108 0h14v14h-14ZM126 0h14v14h-14ZM0 18h14v14h-14ZM18 18h14v14h-14ZM36 18h14v14h-14ZM54 18h14v14h-14ZM72 18h14v14h-14ZM90 18h14v14h-14ZM108 18h14v14h-14ZM126 18h14v14h-14ZM0 36h14v14h-14ZM18 36h14v14h-14ZM36 36h14v14h-14ZM54 36h14v14h-14ZM72 36h14v14h-14ZM90 36h14v14h-14ZM108 36h14v14h-14ZM126 36h14v14h-14ZM0 54h14v14h-14ZM18 54h14v14h-14ZM36 54h14v14h-14ZM54 54h14v14h-14ZM72 54h14v14h-14ZM90 54h14v14h-14ZM108 54h14v14h-14ZM126 54h14v14h-14ZM0 72h14v14h-14ZM18 72h14v14h-14ZM36 72h14v14h-14ZM54 72h14v14h-14ZM72 72h14v14h-14ZM90 72h14v14h-14ZM108 72h14v14h-14ZM126 72h14v14h-14Z"/>
+        <path fill="#36d5c8" stroke="#36d5c8" d="M144 0h14v14h-14ZM144 18h14v14h-14ZM144 36h14v14h-14ZM144 54h14v14h-14ZM144 72h14v14h-14ZM0 90h14v14h-14ZM18 90h14v14h-14ZM36 90h14v14h-14ZM54 90h14v14h-14ZM72 90h14v14h-14ZM90 90h14v14h-14ZM108 90h14v14h-14ZM126 90h14v14h-14ZM144 90h14v14h-14Z"/>
+      </g>
+      <text x="79" y="170" fill="#e5f1f1" font-size="21" font-weight="600">Grausten</text>
+      <text x="79" y="205" font-size="26" font-weight="700" fill="#ffffff">40 → 54</text>
+    </g>
+    <path stroke="#3d6269" d="M36 227H964"/>
+    <g text-anchor="start" font-size="18" fill="#e5f1f1">
+      <rect x="336" y="245" width="14" height="14" rx="2" fill="#ffc465"/>
+      <text x="361" y="259">Original slots</text>
+      <rect x="525" y="245" width="14" height="14" rx="2" fill="#36d5c8"/>
+      <text x="550" y="259">Added slots</text>
+    </g>
+  </g>
+</svg>
