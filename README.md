@@ -1,4 +1,4 @@
-<img align="right" src="icon.png" width="124" alt="An oak chest with a glowing turquoise lock">
+<img align="right" src="chest.svg" width="124" alt="An oak chest with a glowing turquoise lock">
 
 # Oathforge Better Chest
 
